@@ -1,0 +1,96 @@
+Estrutura do site: SMAssessoriaPrevidenciaria
+
+- Projeto principal
+  - package.json
+  - vite.config.ts
+  - tsconfig.json
+  - bunfig.toml
+  - components.json
+  - eslint.config.js
+  - prettierignore
+  - prettierrc
+  - gitignore
+
+- src/
+  - router.tsx
+  - routeTree.gen.ts
+  - server.ts
+  - start.ts
+  - styles.css
+
+  - assets/
+    - arquivos estáticos do site
+
+  - components/
+    - UI componentes reutilizáveis
+    - accordion.tsx
+    - alert-dialog.tsx
+    - alert.tsx
+    - aspect-ratio.tsx
+    - avatar.tsx
+    - badge.tsx
+    - breadcrumb.tsx
+    - button.tsx
+    - calendar.tsx
+    - card.tsx
+    - carousel.tsx
+    - chart.tsx
+    - checkbox.tsx
+    - collapsible.tsx
+    - command.tsx
+    - context-menu.tsx
+    - dialog.tsx
+    - drawer.tsx
+    - dropdown-menu.tsx
+    - form.tsx
+    - hover-card.tsx
+    - input-otp.tsx
+    - input.tsx
+    - label.tsx
+    - menubar.tsx
+    - navigation-menu.tsx
+    - pagination.tsx
+    - popover.tsx
+    - progress.tsx
+    - radio-group.tsx
+    - resizable.tsx
+    - scroll-area.tsx
+    - select.tsx
+    - separator.tsx
+    - sheet.tsx
+    - sidebar.tsx
+    - skeleton.tsx
+    - slider.tsx
+    - sonner.tsx
+    - switch.tsx
+    - table.tsx
+    - tabs.tsx
+    - textarea.tsx
+    - toggle-group.tsx
+    - toggle.tsx
+    - tooltip.tsx
+
+  - hooks/
+    - use-mobile.tsx
+
+  - lib/
+    - config.server.ts
+    - error-capture.ts
+    - error-page.ts
+    - lovable-error-reporting.ts
+    - utils.ts
+    - api/
+      - example.functions.ts
+
+  - routes/
+    - __root.tsx
+    - index.tsx
+    - README.md
+
+Resumo da estrutura:
+- Frontend baseado em React + Vite
+- Rotas organizadas na pasta routes
+- Componentes de interface em src/components/ui
+- Estilos globais em src/styles.css
+- Arquivos de API e utilidades em src/lib
+- Estrutura preparada para um site ou aplicação de assessoria previdenciária
